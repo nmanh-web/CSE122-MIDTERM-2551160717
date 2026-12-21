@@ -8,41 +8,33 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body> 
-    <header id="home">
-        <!-- TODO: Logo, navigation và số lượng trong giỏ -->
-    <header class="header">
-        <div class="container header-container">
-            <a href="#" class="logo">
-                <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm0 10c-1.1 0-2-.9-2-2h2c0 1.1 0 2 0 2z"/>
-                </svg>
-            
-            </a> 
-
-            <nav class="nav">
-                <a href="#home" class="nav-link active">Trang chủ</a>
-                <a href="#products" class="nav-link">Sản phẩm</a>
-                <a href="#contact" class="nav-link">Liên hệ</a>
+    <header id="home" class="site-header bg-white border-bottom sticky-top">
+        <div class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a href="#home" class="site-logo d-inline-flex align-items-center text-decoration-none">
+                <img src="assets/images/logo.png" alt="Logo TechStore" height="40">
+            </a>
+            <nav class="site-nav" aria-label="Điều hướng chính">
+                <ul class="nav gap-3 gap-md-4">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active fw-semibold px-1" aria-current="page">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#catalog" class="nav-link fw-semibold px-1">Sản phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link fw-semibold px-1">Liên hệ</a>
+                    </li>
+                </ul>
             </nav>
-            <a href="#cart-section" class="cart-btn">
-                Giỏ hàng <span class="cart-badge" id="header-cart-count">0</span>
+            <a href="#cart" class="btn cart-link d-inline-flex align-items-center gap-2 px-3 py-2">
+                <span>Giỏ hàng</span>
+                <span id="cart-count" class="badge rounded-pill">0</span>
             </a>
         </div>
     </header>
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>Công nghệ trong tầm tay</h1>
-            <p>Thiết bị hiện đại cho học tập, công việc và giải trí.</p>
-            <a href="#products" class="btn btn-primary hero-btn">Khám phá sản phẩm &rarr;</a>
-        </div>
-    </section>
-
-
-    
     <main>
         <section id="hero">
-            <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
+            <!-- TODO : Banner, tiêu đề, mô tả, nút liên kết -->
         </section>
         <section id="catalog">
             <!-- TODO: 3 cards theo mockup.png -->
@@ -61,3 +53,45 @@
     <script src="js/app.js"></script>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body> 
+    <header id="home">
+        <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm0 10c-1.1 0-2-.9-2-2h2c0 1.1 0 2 0 2z"/>
+                </svg>
+            
+            </a> 
+<body>
+    <header id="home" class="site-header bg-white border-bottom sticky-top">
+        <div class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <a href="#home" class="site-logo d-inline-flex align-items-center text-decoration-none">
+                <img src="assets/images/logo.png" alt="Logo TechStore" height="40">
+            </a>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Trang chủ</a>
+                <a href="#products" class="nav-link">Sản phẩm</a>
+                <a href="#contact" class="nav-link">Liên hệ</a>
+            <nav class="site-nav" aria-label="Điều hướng chính">
+                <ul class="nav gap-2 gap-md-4">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active fw-semibold px-1" aria-current="page">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#catalog" class="nav-link text-dark fw-semibold px-1">Sản phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link text-dark fw-semibold px-1">Liên hệ</a>
+                    </li>
+                </ul>
+            </nav>
+            <a href="#cart-section" class="cart-btn">
