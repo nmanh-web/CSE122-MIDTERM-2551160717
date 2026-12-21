@@ -7,10 +7,39 @@
     <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body> 
     <header id="home">
         <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm0 10c-1.1 0-2-.9-2-2h2c0 1.1 0 2 0 2z"/>
+                </svg>
+            
+            </a> 
+
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Trang chủ</a>
+                <a href="#products" class="nav-link">Sản phẩm</a>
+                <a href="#contact" class="nav-link">Liên hệ</a>
+            </nav>
+            <a href="#cart-section" class="cart-btn">
+                Giỏ hàng <span class="cart-badge" id="header-cart-count">0</span>
+            </a>
+        </div>
     </header>
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Công nghệ trong tầm tay</h1>
+            <p>Thiết bị hiện đại cho học tập, công việc và giải trí.</p>
+            <a href="#products" class="btn btn-primary hero-btn">Khám phá sản phẩm &rarr;</a>
+        </div>
+    </section>
+
+
+    
     <main>
         <section id="hero">
             <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
