@@ -1,1 +1,114 @@
-/* Bài thi CSE122: viết CSS tại đây. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333; }
+
+/* Header */
+#home {
+    border-bottom: 1px solid #ddd; }
+#home .navbar {
+    padding: 15px 0; }
+#home .navbar-brand img {
+    height: 44px; }
+#home .nav-link {
+    color: #333;
+    margin: 0 10px; }
+#home .nav-link:hover {
+    color: #0d6efd; }
+
+/* Banner */
+#hero {
+    background-color: #0d6efd;
+    padding: 50px 0; }
+#hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 15px; }
+#hero p {
+    font-size: 17px;
+    margin-bottom: 20px; }
+
+/* San pham */
+#catalog {
+    background-color: white; }
+#catalog h2 {
+    font-weight: bold;
+    margin-bottom: 30px; }
+#catalog .card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: 0.3s; }
+#catalog .card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); }
+#catalog .card-img-top {
+    height: 180px;
+    object-fit: contain; }
+#catalog .card-body h5 {
+    font-weight: bold; }
+#catalog .card-body p {
+    font-size: 14px; }
+#catalog .add-to-cart {
+    width: 100%; }
+
+/* Gio hang */
+#cart {
+    border-radius: 8px; }
+#cart h2 {
+    font-size: 22px;
+    margin-bottom: 20px; }
+#cart table {
+    vertical-align: middle; }
+#cart th {
+    background-color: #f1f3f5; }
+#cart td img {
+    object-fit: contain; }
+#cartTotal {
+    color: #0d6efd;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Nut trong gio hang */
+#cart .btn-decrease,
+#cart .btn-increase {
+    background-color: #e9ecef;
+    border: 1px solid #ccc; }
+#cart .btn-remove {
+    background-color: #dc3545;
+    color: white; }
+
+/* Dat hang */
+#checkout {
+    border-radius: 8px; }
+#checkout h2 {
+    font-size: 22px;
+    margin-bottom: 20px; }
+#checkout label {
+    font-weight: bold; }
+#checkout input {
+    font-size: 14px; }
+#checkout button {
+    margin-top: 5px; }
+
+/* Footer */
+#contact {
+    background-color: #212529; }
+#contact h5 {
+    font-weight: bold;
+    margin-bottom: 15px; }
+#contact p {
+    font-size: 14px; }
+#contact a {
+    text-decoration: none; }
+#contact a:hover {
+    color: #0d6efd !important; }
+
+/* Dien thoai */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 27px; }
+    #catalog .card {
+        margin-bottom: 15px; }
+    #cart {
+        overflow-x: auto; }
+}
